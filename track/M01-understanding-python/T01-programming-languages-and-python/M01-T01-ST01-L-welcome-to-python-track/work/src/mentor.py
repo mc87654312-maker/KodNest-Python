@@ -5,7 +5,7 @@ class Mentor:
         self.skills = skills
 
     def teach(self):
-        print(f"{self.name} is teaching {self.skills}")
+        print(f"{self.name} is teaching .{self.skills}")
 
 m1 = Mentor("Ayush", 25, "Java")
 print(m1.name, m1.age, m1.skills)

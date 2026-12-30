@@ -28,8 +28,3 @@ numbers = [10, 20, 30, 40, 50]
 print(statistics.mean(numbers))
 print(statistics.median(numbers))
 
-import string
-
-print(string.ascii_letters)
-print(string.digits)
-print(string.punctuation)

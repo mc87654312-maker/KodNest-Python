@@ -1,22 +1,22 @@
-# # Hash method
-# print(hash(10))
-# print(hash("hello"))
-# print(hash(1.0))
+# Hash method
+print(hash(10))
+print(hash("hello"))
+print(hash(1.0))
 
-# x = "Python"
-# print(hash(x))
+x = "Python"
+print(hash(x))
 
-# # hashing in sets
+# hashing in sets
 
-# s = {1, "python"}
-# # print(hash(s)) not posible
+s = {1, "python"}
+# print(hash(s)) not posible
 
-# a = 1
-# b = 1.0
-# print(hash(a))
-# print(hash(b))
-# print(a == b)
-# print(a is b)
+a = 1
+b = 1.0
+print(hash(a))
+print(hash(b))
+print(a == b)
+print(a is b)
 
 # custom hashing - __dunder, magic
 class Person:

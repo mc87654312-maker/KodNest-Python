@@ -20,3 +20,4 @@ class Child(Parent):
 
 obj1 = Child("Madhab", 123)
 obj1.display_name()
+

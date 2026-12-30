@@ -57,3 +57,5 @@ print("\n------ Tester ------")
 test.displayinfo()      # Inherited
 test.work()             # Overridden
 test.salary(45000)      # Specialized
+
+
